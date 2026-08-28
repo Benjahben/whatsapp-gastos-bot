@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-gastos-bot",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp que registra gastos enviados por chat en una planilla de Google Sheets",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "googleapis": "^140.0.1"
+  }
+}
